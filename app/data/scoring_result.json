@@ -1,0 +1,69 @@
+[
+    {
+      "osm_id": "node/123747871",
+      "name": "Cafeneaua Actorilor",
+      "category": "restaurant",
+      "address": "Calea Piscului 8",
+      "phone": "+40724147432",
+      "website": "https://www.cafeneaua-actorilor.com",
+      "email": null,
+      "audit": {
+        "site_are_opened": true,
+        "https_answer": true,
+        "time_of_answer": 8.59,
+        "email": null,
+        "have_form": true,
+        "have_viewport": true,
+        "error_text": null
+      },
+      "have_site": true,
+      "score": {
+        "score": 4,
+        "reason": "The website works and is fully functional, but it suffers from a very slow response time of over 8 seconds.",
+        "first_line": "I noticed that the website for Cafeneaua Actorilor takes over 8 seconds to load, which might be frustrating for potential diners looking at your menu.",
+        "error": null
+      }
+    },
+    {
+      "osm_id": "node/286856042",
+      "name": "Hanul Drumețului",
+      "category": "restaurant",
+      "address": "Bulevardul 1 Mai 28",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "audit": null,
+      "have_site": false,
+      "score": {
+        "score": 5,
+        "reason": "The business has no website, but there is no contact available to reach the owner.",
+        "first_line": "I noticed Hanul Drumețului currently doesn't have an official website for potential guests to view your restaurant's menu and details.",
+        "error": null
+      }
+    },
+    {
+      "osm_id": "node/286859702",
+      "name": "Pizza Hut",
+      "category": "restaurant",
+      "address": "Bulevardul Regina Elisabeta 15-19",
+      "phone": "+40 740 121 903",
+      "website": "https://www.pizzahut.ro/",
+      "email": "contact@pizzahut.ro",
+      "audit": {
+        "site_are_opened": true,
+        "https_answer": true,
+        "time_of_answer": 2.69,
+        "email": null,
+        "have_form": true,
+        "have_viewport": true,
+        "error_text": null
+      },
+      "have_site": true,
+      "score": {
+        "score": 1,
+        "reason": "Pizza Hut is a well-known international chain with its own web development team and a fully functional website.",
+        "first_line": "I noticed your Pizza Hut location is running a fully optimized website, but I wanted to reach out to see if you need any local digital marketing support.",
+        "error": null
+      }
+    }
+  ]
