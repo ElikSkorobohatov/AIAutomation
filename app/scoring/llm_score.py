@@ -10,7 +10,7 @@ from app.models import EnrichedLead, LeadScore
 
 MODEL = os.getenv("SCORING_MODEL", "gemini-3.5-flash")
 
-PROMPT_PATH = Path(__file__).parent / "prompts" / "lead_scoring.txt"
+PROMPT_PATH = Path(__file__).parent / "prompts" / "AGENTS.md"
 SYSTEM_PROMPT = PROMPT_PATH.read_text(encoding="utf-8")
 
 RETRY_DELAYS = [3, 8, 15]
